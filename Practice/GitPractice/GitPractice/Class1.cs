@@ -9,5 +9,6 @@ namespace GitPractice
     class Class1
     {
         //Added Class1 for Revert
+        //Added Line2 for feature2
     }
 }
